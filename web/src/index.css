@@ -14,7 +14,7 @@
   --color-accent: var(--accent);
   --color-success: var(--success);
   --color-warning: var(--warning);
-  --color-danger: var(--danger, var(--error));
+  --color-danger: var(--danger);
   --font-display: "Fraunces", serif;
 }
 
@@ -26,11 +26,8 @@
   --line: #e5e7eb;
   --line-strong: #d1d5db;
   --panel: #f9fafb;
-  --glass: rgba(255, 255, 255, 0.8);
-  --dock: #ffffff;
   --success: #16a34a;
   --warning: #d97706;
-  --error: #dc2626;
   --accent: #2563eb;
   font-family: "Manrope", system-ui, sans-serif;
 }
@@ -44,16 +41,15 @@
     --line: #2d2d2d;
     --line-strong: #404040;
     --panel: #1a1a1a;
-    --glass: rgba(15, 15, 15, 0.8);
-    --dock: #1a1a1a;
     --success: #22c55e;
     --warning: #fbbf24;
-    --error: #ef4444;
   }
 }
 
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
+@layer base {
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+  }
 }
